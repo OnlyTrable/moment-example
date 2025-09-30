@@ -1,0 +1,7 @@
+{
+    "title": "Демонстрация Форматирования Даты (Luxon)",
+    "current_locale": "Текущая используемая локаль",
+    "format_title_1": "Формат dd-MM-yyyy",
+    "format_title_2": "Формат MMM dd, yyyy",
+    "format_title_3": "Формат cccc, LLLL"
+}
